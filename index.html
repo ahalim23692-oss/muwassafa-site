@@ -355,6 +355,7 @@
     btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
     btn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
     if (TITLES[lang]) document.title = TITLES[lang];
+    try { localStorage.setItem('muw-lang', lang); } catch (e) {}
     try {
       var u = new URL(location.href);
       if (lang === 'en') { u.searchParams.set('lang', 'en'); } else { u.searchParams.delete('lang'); }

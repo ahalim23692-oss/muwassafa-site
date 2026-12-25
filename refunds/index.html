@@ -94,7 +94,7 @@
 var T={ar:"سياسة الاسترجاع · مواصفة Muwassafa",en:"Refund policy · Muwassafa"};
 try{s=localStorage.getItem('muw-lang')}catch(e){}
 try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')s=q;}catch(e){}
-function a(l){r.setAttribute('data-lang',l);r.setAttribute('lang',l);r.setAttribute('dir',l==='ar'?'rtl':'ltr');b.textContent=l==='ar'?'EN':'عربي';b.setAttribute('aria-label',l==='ar'?'Switch to English':'التبديل إلى العربية');if(T[l])document.title=T[l];
+function a(l){r.setAttribute('data-lang',l);r.setAttribute('lang',l);r.setAttribute('dir',l==='ar'?'rtl':'ltr');b.textContent=l==='ar'?'EN':'عربي';b.setAttribute('aria-label',l==='ar'?'Switch to English':'التبديل إلى العربية');if(T[l])document.title=T[l];try{localStorage.setItem('muw-lang',l)}catch(e){}
 try{var u=new URL(location.href);if(l==='en'){u.searchParams.set('lang','en')}else{u.searchParams.delete('lang')}history.replaceState(null,'',u.pathname+(u.search||'')+u.hash);}catch(e){}}
 a(s==='en'?'en':'ar');b.addEventListener('click',function(){var n=r.getAttribute('data-lang')==='ar'?'en':'ar';a(n);try{localStorage.setItem('muw-lang',n)}catch(e){}});})();
 </script>
