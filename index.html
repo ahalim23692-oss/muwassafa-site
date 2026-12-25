@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<a class="skip" href="#main"><span class="ar">تخطَّ إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="site-header">
   <div class="wrap header-in">
@@ -341,14 +341,25 @@
 (function () {
   var root = document.documentElement;
   var btn = document.getElementById('langBtn');
+  var TITLES = {
+    ar: "مواصفة Muwassafa — تعلّم ISO 9001 و ISO 22000 بالعربي",
+    en: "Muwassafa — Learn ISO 9001 and ISO 22000 in Arabic"
+  };
   var saved = null;
   try { saved = localStorage.getItem('muw-lang'); } catch (e) {}
+  try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'ar') saved = q; } catch (e) {}
   function apply(lang) {
     root.setAttribute('data-lang', lang);
     root.setAttribute('lang', lang);
     root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
     btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
     btn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    if (TITLES[lang]) document.title = TITLES[lang];
+    try {
+      var u = new URL(location.href);
+      if (lang === 'en') { u.searchParams.set('lang', 'en'); } else { u.searchParams.delete('lang'); }
+      history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+    } catch (e) {}
   }
   apply(saved === 'en' ? 'en' : 'ar');
   btn.addEventListener('click', function () {
