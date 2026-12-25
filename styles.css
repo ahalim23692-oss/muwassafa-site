@@ -69,13 +69,14 @@ html[data-lang="en"] body { font-size: 17px; }
 }
 .lang-btn:hover { background: var(--muted); }
 .header-cta {
-  display: none; align-items: center; gap: 6px; font-size: 14px; font-weight: 600;
-  background: var(--navy); color: #fff; border-radius: 999px; padding: 9px 16px;
+  display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600;
+  background: var(--navy); color: #fff; border-radius: 999px; padding: 8px 13px;
+  white-space: nowrap;
 }
 .header-cta:hover { background: var(--navy-deep); text-decoration: none; }
 @media (min-width: 860px) {
   .nav { display: flex; }
-  .header-cta { display: inline-flex; }
+  .header-cta { font-size: 14px; padding: 9px 16px; }
 }
 
 /* ---------- buttons ---------- */
