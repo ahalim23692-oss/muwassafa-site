@@ -265,6 +265,8 @@ html[data-lang="en"] body { font-size: 17px; }
 .prose h2 .en, .prose h2 span.en { font-size: 14px; font-weight: 400; color: var(--ink-3); }
 .prose p { margin-block-end: 10px; color: var(--ink-2); }
 .prose p.en { font-size: 15px; color: var(--ink-3); }
+html[data-lang="en"] .prose p.en { font-size: 16px; color: var(--ink-2); }
+html[data-lang="en"] .prose .h1en { font-size: clamp(26px, 3.4vw, 34px); font-weight: 700; color: var(--ink); }
 .prose ul, .prose ol { color: var(--ink-2); margin-block-end: 10px; }
 .prose li { margin-block-end: 6px; }
 .prose table { width: 100%; border-collapse: collapse; margin-block: 12px; font-size: 15px; }
