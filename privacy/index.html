@@ -28,52 +28,54 @@
 
 <section>
   <h2><span class="ar">الفكرة في سطر</span><span class="en">In one line</span></h2>
-  <p class="ar">بيانات تعلّمك بتفضل على جهازك، وبيانات تواصلك (إيميل وموبايل) و<b>إجاباتك على أسئلة التعريف</b> بتروح لسجل واحد عندنا عشان نقدر نكلمك. الصفحة دي بتقول بيتجمع إيه بالظبط، وليه، وفين بيتخزن، وإزاي تمسحه.</p>
-  <p class="en" dir="ltr" lang="en">What you learn stays on your device. Your contact details (email and phone) and your answers to the onboarding questions go to one record we keep, so that we can reach you. This page says exactly what is collected, why, where it is stored, and how to delete it.</p>
+  <p class="ar">على الموقع بنحتفظ بحاجتين بس: <b>بيانات حسابك</b> (إيميل وكلمة سر) و<b>تقدمك في الدروس</b>. المحتوى المدفوع محفوظ على السيرفر، والحساب هو اللي بيفتحه. الصفحة دي بتقول بيتجمع إيه بالظبط، وليه، وفين بيتخزن، وإزاي تمسحه.</p>
+  <p class="en" dir="ltr" lang="en">On the site we keep two things only: <b>your account details</b> (email and password) and <b>your progress through the lessons</b>. Paid content is held on the server, and your account is what opens it. This page says exactly what is collected, why, where it is stored, and how to delete it.</p>
 </section>
 
 <section>
   <h2><span class="ar">إيه اللي بنجمعه</span><span class="en">What we collect</span></h2>
-  <p class="ar">لما تسجّل في التطبيق (مش الدخول كضيف): الإيميل (مطلوب)، الموبايل (اختياري)، الاسم اللي تكتبه، مجالك، وإجاباتك على أسئلة التعريف: مؤهلك، شغلك الحالي، خبرتك، هدفك، شهاداتك، ووقت المذاكرة اليومي.</p>
-  <p class="ar">ومعاهم بنبعت: نسخة التطبيق، لغة الاستخدام، ومعرّف عشوائي للجهاز بيتولّد على جهازك أول مرة. المعرّف ده مش رقم جهازك ولا حاجة تعرّف شخصك، وبنستخدمه عشان نحدّث نفس السجل بدل ما نعمل سجل جديد كل مرة.</p>
-  <p class="en" dir="ltr" lang="en">When you register in the app (not when you continue as a guest): your email (required), your phone (optional), the name you type, your field, and your onboarding answers: degree, current job, experience, goal, certificates, and daily study time.</p>
-  <p class="en" dir="ltr" lang="en">Along with those we send the app version, the interface language, and a random device identifier generated on your device the first time. It is not your device ID and does not identify you personally; it lets us update the same record instead of creating a new one each time.</p>
+  <p class="ar">لما تعمل حساب على الموقع: الإيميل وكلمة السر. كلمة السر بتتخزن مشفّرة (هاش) في نظام Supabase Auth، ومحدش عندنا بيشوفها ولا بيقدر يقراها.</p>
+  <p class="ar">وتقدمك: أي درس خلصته، ودرجة التقييم النهائي لو عملته. واشتراكك: المسار، وحالته، وتاريخ بدايته وانتهائه.</p>
+  <p class="ar">مفيش تحليلات، ومفيش تتبّع إعلاني، ومفيش تقارير أخطاء، ومفيش بيع بيانات.</p>
+  <p class="en" dir="ltr" lang="en">When you create an account on the site: your email and a password. The password is stored hashed in Supabase Auth; nobody here sees it or can read it.</p>
+  <p class="en" dir="ltr" lang="en">And your progress: which lessons you have completed, and the score of a final assessment if you took it. And your subscription: the track, its status, and its start and end dates.</p>
+  <p class="en" dir="ltr" lang="en">There is no analytics, no advertising tracking, no crash reporting, and no selling of data.</p>
 </section>
 
 <section>
-  <h2><span class="ar">إيه اللي بيفضل على جهازك</span><span class="en">What stays on your device</span></h2>
-  <p class="ar">تقدمك في الدروس، إجاباتك في الأسئلة، مشروعك الشهري، الشهادات اللي بتطلعها، والمسودات — كلها متخزنة على جهازك، ومش بترفع على أي سيرفر. لو مسحت التطبيق أو مسحت بياناته، دي بتروح معاه.</p>
-  <p class="en" dir="ltr" lang="en">Your progress through the lessons, your answers to the questions, your monthly project, the certificates you issue and your drafts are all stored on your own device and are not uploaded to any server. If you uninstall the app or clear its data, they go with it.</p>
+  <h2><span class="ar">إيه اللي بيفضل في المتصفح</span><span class="en">What stays in your browser</span></h2>
+  <p class="ar">جلسة الدخول بس، عشان تفضل داخل وانت بتتنقل بين الصفحات. لو مسحت بيانات المتصفح، هتخرج من الحساب وتدخل تاني بنفس الإيميل وكلمة السر.</p>
+  <p class="en" dir="ltr" lang="en">Only your sign-in session, so you stay signed in as you move between pages. If you clear your browser data you are signed out, and you sign in again with the same email and password.</p>
 </section>
 
 <section>
   <h2><span class="ar">ليه بنجمعها</span><span class="en">Why we collect it</span></h2>
-  <p class="ar">الإيميل عشان نكلمك (تحديثات، ومتابعة لو وقفت حاجة). الموبايل عشان يبقى مربوط بحسابك لو اشتركت بعدين. وإجابات التعريف عشان نعرف مين بيستخدم التطبيق وجاي منين، ونرتّب المحتوى على الأساس ده.</p>
-  <p class="en" dir="ltr" lang="en">Your email so we can reach you (updates, and a follow-up if something stops you). Your phone so it stays attached to your account if you subscribe later. Your onboarding answers so we know who uses the app and where they come from, and order the content accordingly.</p>
+  <p class="ar">الإيميل هو اللي بيعرّف حسابك، وهو اللي بيحدد المحتوى اللي بيتفتح لك. والتقدم بنحفظه على السيرفر عشان تلاقيه من أي جهاز، وعشان تكمل من الدرس اللي وقفت عنده.</p>
+  <p class="en" dir="ltr" lang="en">Your email identifies your account and decides which content opens for you. Progress is kept on the server so you find it from any device and can continue from the lesson you stopped at.</p>
 </section>
 
 <section>
   <h2><span class="ar">فين بتتخزن</span><span class="en">Where it is stored</span></h2>
-  <p class="ar">السجل بيتخزن في قاعدة بيانات على Supabase، وهي خدمة استضافة قواعد بيانات. مفيش بيع ولا مشاركة مع أي حد تاني، ومفيش إعلانات، ومفيش تحليلات، ومفيش تقارير أخطاء.</p>
-  <p class="en" dir="ltr" lang="en">The record is stored in a database hosted by Supabase, a database hosting service. Nothing is sold or shared with anyone else. There is no advertising, no analytics and no crash reporting.</p>
+  <p class="ar">بيانات الحساب والتقدم والاشتراك، وملفات الدروس، بيتخزنوا على Supabase: قاعدة بيانات ومساحة ملفات خاصة، والملفات المدفوعة مش بتفتح غير لحساب ليه وصول. وصفحات الموقع نفسها ملفات ثابتة على GitHub Pages، ومفيش سيرفر خاص بينا.</p>
+  <p class="en" dir="ltr" lang="en">Account data, progress, subscriptions and the lesson files are stored on Supabase: a database and a private file store, where paid files open only for an account with access. The site's own pages are static files on GitHub Pages; we run no server of our own.</p>
 </section>
 
 <section>
-  <h2><span class="ar">الإنترنت</span><span class="en">Internet</span></h2>
-  <p class="ar">التطبيق بيطلب صلاحية الإنترنت عشان يبعت السجل ده بس. الدروس والفيديوهات والأسئلة كلها جوه التطبيق وبتشتغل من غير اتصال، ولو مفيش نت وقت التسجيل السجل بيتحفظ على جهازك ويتبعت أول ما الاتصال يرجع.</p>
-  <p class="en" dir="ltr" lang="en">The app asks for the internet permission only to send that record. The lessons, videos and questions are all inside the app and work with no connection; if you register while offline, the record is kept on your device and sent as soon as you are back online.</p>
+  <h2><span class="ar">المحتوى والإنترنت</span><span class="en">Content and the internet</span></h2>
+  <p class="ar">الموقع محتاج اتصال بالإنترنت: الدرس بيتطلب من السيرفر لما تفتحه، وده اللي بيخلي المحتوى المدفوع محمي.</p>
+  <p class="en" dir="ltr" lang="en">The site needs an internet connection: a lesson is requested from the server when you open it, and that is what keeps paid content protected.</p>
 </section>
 
 <section>
-  <h2><span class="ar">الدخول كضيف</span><span class="en">Continuing as a guest</span></h2>
-  <p class="ar">لو دخلت كضيف من غير إيميل، بنبعت إجابات التعريف بس، من غير اسم ولا إيميل ولا موبايل، ومربوطة بالمعرّف العشوائي للجهاز. تقدر تضيف إيميلك في أي وقت من صفحة «بياناتي» في التطبيق.</p>
-  <p class="en" dir="ltr" lang="en">If you continue as a guest without an email, we send the onboarding answers only, with no name, email or phone, attached to the random device identifier. You can add your email at any time from the “My details” screen in the app.</p>
+  <h2><span class="ar">تطبيق أندرويد</span><span class="en">The Android app</span></h2>
+  <p class="ar">تطبيق أندرويد لسه ما نزلش. لما ينزل هيكون ليه إشعار خصوصية خاص بيه، والسياسة دي بتغطي الموقع.</p>
+  <p class="en" dir="ltr" lang="en">The Android app has not been released. When it ships it will carry its own privacy notice; this policy covers the website.</p>
 </section>
 
 <section>
   <h2><span class="ar">الحذف</span><span class="en">Deleting your data</span></h2>
-  <p class="ar">تقدر تمسح الإيميل والموبايل من صفحة «بياناتي» في التطبيق. ولو عايز نمسح السجل كله من قاعدة البيانات، ابعت من الإيميل اللي سجلت بيه على info@muwassafa.com واكتب «امسح بياناتي»، ونمسحه في خلال 7 أيام. ومسح بيانات التطبيق من إعدادات الجهاز بيمسح كل حاجة على الموبايل.</p>
-  <p class="en" dir="ltr" lang="en">You can clear your email and phone from the “My details” screen in the app. To have the whole record deleted from our database, email info@muwassafa.com from the address you registered with and write “delete my data”; we delete it within 7 days. Clearing the app data from your device settings removes everything held on the phone.</p>
+  <p class="ar">لو عايز تمسح الحساب كله، ابعت من نفس الإيميل المسجل على <a href="mailto:info@muwassafa.com">info@muwassafa.com</a> واكتب «امسح بياناتي». بنمسح الحساب وتقدمه وبيانات اشتراكه في خلال 7 أيام، وبنجاوبك على نفس الإيميل. ولو فيه اشتراك مدفوع شغال، الاسترجاع ليه سياسته لوحده.</p>
+  <p class="en" dir="ltr" lang="en">To delete the whole account, email <a href="mailto:info@muwassafa.com">info@muwassafa.com</a> from the address registered on it and write “delete my data”. We delete the account, its progress and its subscription record within 7 days and reply to the same address. If a paid subscription is running, the refund policy applies separately.</p>
 </section>
 
 <section>
