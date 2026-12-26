@@ -28,7 +28,7 @@
     var media = el('div', 'tcard-media');
     var tile = el('div', 'tile');
     tile.appendChild(el('span', 'tnum', n));
-    tile.appendChild(el('span', 'tname', lang === 'ar' ? tr.title_ar : tr.title_en));
+    tile.appendChild(el('span', 'tcode', tr.code));
     media.appendChild(tile);
 
     var pill;
