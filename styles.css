@@ -370,3 +370,16 @@ a.lt-card:hover { box-shadow: 0 8px 24px rgb(77 53 51 / 0.10); transform: transl
 .lt-code { font-size: 13px; color: var(--ink-3); }
 .lt-meta { font-size: 13px; color: var(--ink-2); margin-top: 6px; }
 .live-loading, .live-note { color: var(--ink-3); font-size: 14px; margin: 12px 0 0; }
+
+/* ---------- compact nav on phones ---------- */
+@media (max-width: 859px) {
+  .header-in { flex-wrap: wrap; padding-block-end: 8px; }
+  .site-header .nav {
+    display: flex; order: 3; flex-basis: 100%;
+    gap: 18px; margin: 0; padding: 2px 0 0;
+    font-size: 14px; overflow-x: auto; white-space: nowrap;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .site-header .nav::-webkit-scrollbar { display: none; }
+  .site-header .nav a { color: var(--ink-2); }
+}
