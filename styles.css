@@ -251,9 +251,22 @@ html[data-lang="en"] body { font-size: 17px; }
   border-radius: 999px; padding: 5px 12px; margin-block-end: 12px;
 }
 .download .ios-note { margin-block-start: 4px; }
+/* teaser email capture (replaces the old download button) */
+.download .teaser-col { width: 100%; }
+.download .teaser-form { display: grid; gap: 10px; margin: 0; }
+.download .teaser-form #soonEmail {
+  width: 100%; min-width: 0; padding: 14px 16px;
+  border: 0; border-radius: 12px; font: inherit; font-size: 16px;
+  direction: ltr; text-align: left; background: #fff; color: var(--ink);
+}
+.download .teaser-form .btn { width: 100%; }
+.download .teaser-form .hp { position: absolute; inset-inline-start: -9999px; width: 1px; height: 1px; opacity: 0; }
+.download .form-msg { margin-block-start: 10px; font-size: 14.5px; line-height: 1.7; color: #fff; }
+.download .form-msg.bad { color: #ffd9d4; }
 @media (min-width: 780px) {
   .download { flex-direction: row; align-items: center; justify-content: space-between; padding: 34px 36px; gap: 28px; }
   .download .dl-text { max-width: 62ch; }
+  .download .teaser-col { flex: 0 0 360px; width: auto; }
 }
 
 /* ---------- prose (terms, refunds, 404) ---------- */

@@ -33,7 +33,7 @@
     </nav>
     <div class="header-tools">
       <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
-      <a class="header-cta" href="#download"><span class="ar">حمّل التطبيق</span><span class="en">Download</span></a>
+      <a class="header-cta" href="#soon"><span class="ar">قريبًا</span><span class="en">Coming soon</span></a>
     </div>
   </div>
 </header>
@@ -60,9 +60,9 @@
           <span class="en">So I built Muwassafa to give a third way: an Arabic app that explains the standards the way you meet them on the production line.</span>
         </p>
         <div class="hero-actions">
-          <a class="btn" href="#download">
-            <span class="ar">نزّل نسخة البيتا للأندرويد</span><span class="en">Download the Android beta</span>
-            <span class="btn-sub"><span class="ar">APK · 75.7 ميجا</span><span class="en">APK · 75.7 MB</span></span>
+          <a class="btn" href="#soon">
+            <span class="ar">التطبيق قريبًا</span><span class="en">The app is coming</span>
+            <span class="btn-sub"><span class="ar">سيب إيميلك وهنبلغك</span><span class="en">Leave your email to be told</span></span>
           </a>
           <a class="btn btn-ghost" href="#tracks">
             <span class="ar">شوف المسارات التسعة</span><span class="en">See the nine tracks</span>
@@ -278,33 +278,31 @@
     </div>
   </section>
 
-  <section class="section" id="download">
+  <section class="section" id="soon">
     <div class="wrap">
       <div class="download">
         <div class="dl-text">
-          <p class="beta-hint"><span class="ar">بيتا بتتحدّث باستمرار: إصلاحات ودروس جديدة بتنزل بانتظام.</span><span class="en">A beta that keeps moving: fixes and new lessons land regularly.</span></p>
-          <h2><span class="ar">نزّل نسخة البيتا للأندرويد</span><span class="en">Download the Android beta</span></h2>
+          <p class="beta-hint"><span class="ar">قريبًا</span><span class="en">Coming soon</span></p>
+          <h2><span class="ar">التطبيق جاي على أندرويد</span><span class="en">The Android app is on its way</span></h2>
           <p>
-            <span class="ar">التطبيق على أندرويد، ولسه مش منشور على Google Play. اللي تحت دي نسخة بيتا، نزّلها وجرّبها، ولو حصلتلك مشكلة ابعتلي.</span>
-            <span class="en">The app runs on Android and is not published on Google Play yet. What is below is a beta build: download it and try it, and if you hit a problem, tell me.</span>
+            <span class="ar">النسخة العامة مقفولة دلوقتي، والتطبيق هينزل لما يبقى جاهز. اللي جواه: تسعة مسارات — ISO 9001، و22000 مع HACCP، و14001، و45001، و17025، وتحليل البيانات، وSix Sigma، ومسار التنفيذ، والتدقيق الداخلي — ١٦٣ درس و٧٦٠ سؤال، عربي وإنجليزي، وكل درس مبني على مشكلة بتقابلك على خط الإنتاج.</span>
+            <span class="en">The public build is closed for now, and the app lands when it is ready. Inside: nine tracks — ISO 9001, 22000 with HACCP, 14001, 45001, 17025, data analysis, Six Sigma, the implementation track and internal auditing — 163 lessons and 760 questions, in Arabic and English, each lesson built on a problem you meet on the production line.</span>
           </p>
           <p class="meta">
-            <span class="ar">الإصدار 3.7.71 (vc69) · 79,340,747 بايت (75.7 ميجا) · أندرويد</span>
-            <span class="en">Version 3.7.71 (vc69) · 79,340,747 bytes (75.7 MB) · Android</span>
-          </p>
-          <p class="meta ios-note">
-            <span class="ar">نسخة الآيفون لسه مش متاحة، وجاية قريب.</span>
-            <span class="en">The iPhone version is not out yet; it is coming soon.</span>
+            <span class="ar">سيب إيميلك وهبعتلك رسالة واحدة لما يفتح. مفيش تاريخ محدد لسه، ومفيش إعلانات ولا رسايل تانية.</span>
+            <span class="en">Leave your email and I will send you one message when it opens. There is no date yet, and no ads or other mail.</span>
           </p>
         </div>
-        <div>
-          <a class="btn" href="https://github.com/ahalim23692-oss/muwassafa-site/releases/download/apk-r23/Muwassafa-3.7.71-vc69-r23.apk" download>
-            <span class="ar">نزّل نسخة البيتا للأندرويد</span><span class="en">Download the Android beta</span>
-            <span class="btn-sub"><span class="ar">APK · 75.7 ميجا</span><span class="en">APK · 75.7 MB</span></span>
-          </a>
+        <div class="teaser-col">
+          <form class="teaser-form" id="soonForm" novalidate>
+            <input id="soonEmail" type="email" name="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="name@example.com" aria-label="الإيميل / Email" required>
+            <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit" id="soonBtn"><span class="ar">بلّغني لما يفتح</span><span class="en">Tell me when it opens</span></button>
+          </form>
+          <p class="form-msg" id="soonMsg" role="status" aria-live="polite"></p>
           <p class="meta" style="margin-block-start:10px">
-            <span class="ar">ولو حابب تسأل قبل ما تنزّل، <a class="inline" href="mailto:a.halim23692@gmail.com?subject=Request%20a%20trial%20build%20of%20Muwassafa">ابعتلي إيميل</a>.</span>
-            <span class="en">And if you would like to ask before downloading, <a class="inline" href="mailto:a.halim23692@gmail.com?subject=Request%20a%20trial%20build%20of%20Muwassafa">email me</a>.</span>
+            <span class="ar">الإيميل بيتخزن في سجل مواصفة على Supabase، وبيستخدم للتنبيه ده بس. <a class="inline" href="/privacy/">سياسة الخصوصية</a>.</span>
+            <span class="en">Your email goes into Muwassafa's record on Supabase and is used for this notice only. <a class="inline" href="/privacy/">Privacy policy</a>.</span>
           </p>
         </div>
       </div>
@@ -367,6 +365,100 @@
     var next = root.getAttribute('data-lang') === 'ar' ? 'en' : 'ar';
     apply(next);
     try { localStorage.setItem('muw-lang', next); } catch (e) {}
+  });
+})();
+</script>
+<script>
+(function () {
+  var form = document.getElementById('soonForm');
+  if (!form) return;
+  var input = document.getElementById('soonEmail');
+  var btn = document.getElementById('soonBtn');
+  var msg = document.getElementById('soonMsg');
+  var root = document.documentElement;
+
+  var URL = 'https://upnpsgjqrefsgmotqovs.supabase.co/rest/v1/subscribers?on_conflict=device_id';
+  var KEY = 'sb_publishable_CHPCtxsY3ufUXYEka320ww_HOMH85SJ';
+  var K_DEVICE = 'mwDeviceIdWeb';
+
+  function deviceId() {
+    try {
+      var id = localStorage.getItem(K_DEVICE);
+      if (id) return id;
+      id = 'web-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+      localStorage.setItem(K_DEVICE, id);
+      return id;
+    } catch (e) { return 'web-' + Date.now().toString(36); }
+  }
+
+  function say(kind, ar, en) {
+    msg.className = 'form-msg' + (kind ? ' ' + kind : '');
+    msg.textContent = '';
+    var a = document.createElement('span'); a.className = 'ar'; a.textContent = ar;
+    var b = document.createElement('span'); b.className = 'en'; b.textContent = en;
+    msg.appendChild(a); msg.appendChild(b);
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = String(input.value || '').replace(/\s+/g, '').toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(email)) {
+      say('bad', 'اكتب إيميل صحيح.', 'Enter a valid email address.');
+      input.focus();
+      return;
+    }
+    /* filled by a bot: answer as if it worked, send nothing */
+    if (form.company && form.company.value) {
+      say('', 'تم. هبعتلك رسالة واحدة لما التطبيق يفتح.', 'Done. I will send you one message when the app opens.');
+      input.value = '';
+      return;
+    }
+    var lang = root.getAttribute('data-lang') === 'en' ? 'en' : 'ar';
+    var rec = {
+      device_id: deviceId(),
+      guest: false,
+      field: '',
+      onboarding: null,
+      lang: lang,
+      platform: 'web',
+      source: 'site',
+      name: '',
+      email: email,
+      phone: '',
+      updated_at: new Date().toISOString()
+    };
+    btn.disabled = true;
+    say('', 'بنسجّل…', 'Saving…');
+    var done = false;
+    var timer = setTimeout(function () {
+      if (done) return;
+      done = true; btn.disabled = false;
+      say('bad', 'خد وقت أطول من المتوقع. جرّب تاني.', 'That took longer than expected. Try again.');
+    }, 12000);
+    fetch(URL, {
+      method: 'POST',
+      cache: 'no-store',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': KEY,
+        'Authorization': 'Bearer ' + KEY,
+        'Prefer': 'resolution=merge-duplicates,return=minimal'
+      },
+      body: JSON.stringify(rec)
+    }).then(function (r) {
+      if (done) return;
+      done = true; clearTimeout(timer); btn.disabled = false;
+      if (r && (r.ok || r.status === 201 || r.status === 204)) {
+        say('', 'تم. هبعتلك رسالة واحدة لما التطبيق يفتح.', 'Done. I will send you one message when the app opens.');
+        input.value = '';
+      } else {
+        say('bad', 'معرفناش نسجّل الإيميل. جرّب تاني.', 'We could not save your email. Try again.');
+      }
+    }).catch(function () {
+      if (done) return;
+      done = true; clearTimeout(timer); btn.disabled = false;
+      say('bad', 'معرفناش نسجّل الإيميل. جرّب تاني.', 'We could not save your email. Try again.');
+    });
   });
 })();
 </script>
