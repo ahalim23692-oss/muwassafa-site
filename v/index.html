@@ -51,8 +51,8 @@
   <h1><span class="ar">التحقق من شهادة</span><span class="en">Verify a certificate</span></h1>
   <p class="h1en" dir="ltr" lang="en">Certificate verification</p>
 
-  <p class="ar">شهادات أحزمة Six Sigma بتطلع من التطبيق برقم شهادة ورابط تحقق. اكتب الرقم هنا، أو امسح الـQR اللي على الشهادة، والصفحة دي بتقولك إذا كان الرقم ده موجود في سجل مواصفة ولا لأ، وبتعرض البيانات اللي اتسجلت وقت الإصدار.</p>
-  <p class="en" dir="ltr" lang="en">Six Sigma belt certificates are issued by the app with a credential ID and a verification link. Type the ID here, or scan the QR code on the certificate, and this page says whether that ID exists in Muwassafa's register and shows the details recorded when it was issued.</p>
+  <p class="ar">اللي بيتحقق هنا هو سجل تعلّم أحزمة Six Sigma: حزام Six Sigma في مواصفة سجل تعلّم داخلي، مش شهادة معتمدة. السجل بيطلع من التطبيق بكود QR ورابط تحقق. اكتب الرقم هنا، أو امسح الـQR اللي على السجل، والصفحة دي بتقولك إذا كان الرقم ده موجود في سجل مواصفة ولا لأ، وبتعرض البيانات اللي اتسجلت وقت الإصدار.</p>
+  <p class="en" dir="ltr" lang="en">What this page verifies is a Six Sigma belt learning record: in Muwassafa the belt is an internal learning record, not an accredited certification. The record is issued by the app with a credential ID, a QR code and a verification link. Type the ID here, or scan the QR code on the record, and this page says whether that ID exists in Muwassafa's register and shows the details recorded when it was issued.</p>
 
   <div class="vBox">
     <form class="vRow" id="vForm" novalidate>
@@ -60,7 +60,7 @@
              placeholder="MW-G-2026Q4-3F9A2B" aria-label="رقم الشهادة / Credential ID">
       <button id="vGo" type="submit"><span class="ar">تحقق</span><span class="en">Verify</span></button>
     </form>
-    <p class="vHint"><span class="ar">الرقم مطبوع على الشهادة نفسها، وشكله زي المثال اللي فوق.</span><span class="en">The ID is printed on the certificate itself, in the shape of the example above.</span></p>
+    <p class="vHint"><span class="ar">الرقم مطبوع على سجل الحزام نفسه، وشكله زي المثال اللي فوق.</span><span class="en">The ID is printed on the belt record itself, in the shape of the example above.</span></p>
     <div id="vOut" aria-live="polite"></div>
   </div>
 
@@ -68,8 +68,8 @@
     <h2><span class="ar">الصفحة دي بتتحقق من إيه بالظبط</span><span class="en">What this page actually checks</span></h2>
     <p class="ar">بنسأل سجل مواصفة بسؤال واحد: هل الرقم ده موجود فيه؟ ولو موجود، بنعرض الاسم والحزام والتاريخ والنافذة اللي التطبيق سجّلهم لحظة الإصدار. البيانات دي بتيجي من السجل، مش من الرابط اللي فتحت منه الصفحة، فأي حد يعدّل في اللينك مش بيغيّر اللي بيتعرض.</p>
     <p class="en" dir="ltr" lang="en">We ask Muwassafa's register one question: is this ID in it? If it is, we show the name, belt, date and window the app recorded at the moment of issue. Those details come from the register, not from the link you opened, so editing the link cannot change what is shown.</p>
-    <p class="ar">واللي الصفحة دي مش بتقدر تثبته: مواصفة مش جهة اعتماد رسمية ومش معتمدة من ISO، والشهادة سجل إتمام داخلي مش شهادة معتمدة. والسجل نفسه بيتكتب من التطبيق، فوجود الرقم معناه إن الشهادة صادرة من نسخة من تطبيق مواصفة ولسه زي ما هي، ومش معناه إن الامتحان اتعمل بإشراف أو إن صاحبها اتمتحن قدام طرف تالت.</p>
-    <p class="en" dir="ltr" lang="en">And what this page cannot prove: Muwassafa is not an official certification body and is not accredited by ISO; the certificate is an internal completion record, not an accredited certificate. The register is written by the app, so an ID being present means the certificate was issued by a copy of the Muwassafa app and has not changed since. It does not mean the exam was invigilated or that the holder was tested in front of a third party.</p>
+    <p class="ar">واللي الصفحة دي مش بتقدر تثبته: مواصفة مش جهة اعتماد رسمية ومش معتمدة من ISO، وحزام Six Sigma سجل تعلّم داخلي مش شهادة معتمدة. والسجل نفسه بيتكتب من التطبيق، فوجود الرقم معناه إن السجل صادر من نسخة من تطبيق مواصفة ولسه زي ما هي، ومش معناه إن الامتحان اتعمل بإشراف أو إن صاحبها اتمتحن قدام طرف تالت.</p>
+    <p class="en" dir="ltr" lang="en">And what this page cannot prove: Muwassafa is not an official certification body and is not accredited by ISO; the Six Sigma belt is an internal learning record, not an accredited certificate. The register is written by the app, so an ID being present means the record was issued by a copy of the Muwassafa app and has not changed since. It does not mean the exam was invigilated or that the holder was tested in front of a third party.</p>
     <p class="ar">مش بنعرض هنا أي قايمة شهادات ولا بنقبل بحث بالاسم، والرقم بيتقارن بالظبط زي ما هو.</p>
     <p class="en" dir="ltr" lang="en">No list of certificates is shown here and there is no search by name; the ID is matched exactly as it is.</p>
   </div>
@@ -81,7 +81,7 @@
       <div class="footer-brand"><img src="/assets/logo.svg" alt="مواصفة Muwassafa"></div>
       <p class="footer-meta" style="margin-block-start:10px">
         <span class="ar">٦ أكتوبر، الجيزة، مصر</span><span class="en">6th of October, Giza, Egypt</span><br>
-        <a href="mailto:info@muwassafa.com">info@muwassafa.com</a> · <a href="tel:+201145873133" dir="ltr">+20 114 587 3133</a>
+        <a href="mailto:info@muwassafa.com">info@muwassafa.com</a>
       </p>
     </div>
     <nav class="footer-links" aria-label="روابط">
