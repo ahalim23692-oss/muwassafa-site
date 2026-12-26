@@ -1,0 +1,141 @@
+/* Muwassafa — course reader styles. Same palette as the site: warm paper,
+   brown ink, brand navy, mint wash. Arabic-first, RTL. */
+:root {
+  --page: #fdfcfb;
+  --raised: #ffffff;
+  --muted: #f6f2ef;
+  --ink: #4d3533;
+  --ink-2: rgb(77 53 51 / 0.72);
+  --ink-3: rgb(77 53 51 / 0.52);
+  --hairline: rgb(77 53 51 / 0.12);
+  --navy: #0f4c5c;
+  --navy-deep: #0a3742;
+  --mint: #c0e1dc;
+  --seafoam: #7f9c7d;
+  --radius: 14px;
+  --wrap: 860px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: 'Cairo', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+a { color: var(--navy); }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+
+.site-header { border-bottom: 1px solid var(--hairline); background: var(--raised); }
+.header-in { display: flex; align-items: center; gap: 16px; height: 64px; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.brand img { height: 30px; display: block; }
+.header-tools { margin-inline-start: auto; display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.who { color: var(--ink-2); max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+button, .btn { font: inherit; cursor: pointer; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: 1px solid var(--hairline); background: var(--raised); color: var(--ink);
+  border-radius: 999px; padding: 10px 18px; text-decoration: none;
+}
+.btn-small { padding: 6px 14px; font-size: 14px; }
+.btn-primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btn-primary:hover { background: var(--navy-deep); }
+.btn-ghost { background: transparent; }
+.link { background: none; border: 0; color: var(--navy); padding: 0; text-decoration: underline; font-size: 14px; }
+.lang-btn { border: 1px solid var(--hairline); background: var(--raised); border-radius: 999px; padding: 4px 12px; }
+
+main { padding: 28px 0 64px; }
+.page-head { margin: 8px 0 22px; }
+.page-head h1 { font-size: 30px; margin: 0 0 6px; }
+.lede { color: var(--ink-2); margin: 0; max-width: 62ch; }
+.back { display: inline-block; margin-bottom: 14px; text-decoration: none; color: var(--ink-2); font-size: 15px; }
+
+.track-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.track-card {
+  display: block; background: var(--raised); border: 1px solid var(--hairline);
+  border-radius: var(--radius); padding: 18px; text-decoration: none; color: inherit;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.track-card:hover { box-shadow: 0 6px 20px rgb(77 53 51 / 0.08); transform: translateY(-1px); }
+.track-card.is-locked { background: linear-gradient(180deg, #fff, var(--muted)); }
+.track-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.track-code { font-size: 12px; letter-spacing: .02em; color: var(--ink-3); }
+.track-card h2 { font-size: 20px; margin: 6px 0 4px; }
+.track-blurb { color: var(--ink-2); font-size: 15px; margin: 0 0 12px; }
+.track-meta { display: flex; gap: 14px; font-size: 13px; color: var(--ink-3); }
+.pill { font-size: 12px; border-radius: 999px; padding: 2px 10px; border: 1px solid var(--hairline); }
+.pill-free { background: var(--mint); border-color: transparent; color: var(--navy-deep); }
+.pill-open { background: #eef6f4; color: var(--navy); }
+.pill-locked { background: var(--muted); color: var(--ink-3); }
+
+.track-progress { margin-top: 14px; display: flex; align-items: center; gap: 10px; }
+.track-progress.wide { max-width: 420px; }
+.bar { flex: 1; height: 6px; background: var(--muted); border-radius: 999px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--seafoam); }
+
+.lesson-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lesson-row a { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; background: var(--raised); border: 1px solid var(--hairline); border-radius: 12px; text-decoration: none; color: inherit; }
+.lesson-row.is-locked a { opacity: .62; }
+.lesson-num { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: 14px; min-width: 22px; }
+.lesson-body b { display: block; font-weight: 600; font-size: 16px; }
+.lesson-body small { color: var(--ink-3); font-size: 13px; }
+
+.note-lock { background: #fffaf3; border: 1px solid #f0e2cc; border-radius: var(--radius); padding: 18px; margin: 16px 0; }
+.note-lock strong { display: block; margin-bottom: 4px; }
+.note-lock p { margin: 6px 0 0; color: var(--ink-2); font-size: 15px; }
+.muted { color: var(--ink-3); }
+
+.lesson-head { margin-bottom: 18px; }
+.lesson-head h1 { font-size: 27px; margin: 6px 0 0; line-height: 1.45; }
+.lesson { max-width: 72ch; }
+.lesson p { margin: 0 0 14px; }
+.b-heading { font-size: 21px; margin: 28px 0 10px; }
+.b-label { display: block; font-size: 12px; color: var(--seafoam); letter-spacing: .04em; margin-bottom: 2px; }
+.b-bullets { margin: 0 0 16px; padding-inline-start: 22px; }
+.b-bullets li { margin-bottom: 6px; }
+.b-row { border-inline-start: 3px solid var(--mint); padding-inline-start: 14px; margin: 0 0 16px; }
+.b-callout { background: #f3f8f7; border-radius: 12px; padding: 14px 16px; margin: 0 0 16px; }
+.b-callout p { margin: 6px 0 0; }
+.b-figure { margin: 18px 0; }
+.b-figure img, .b-video video { width: 100%; border-radius: 12px; display: block; background: var(--muted); }
+.b-figure figcaption { font-size: 13px; color: var(--ink-3); margin-top: 8px; }
+.media-missing { height: 2px; }
+.b-doc { background: var(--raised); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px; margin: 18px 0; font-size: 15px; }
+.doc-title { font-weight: 700; margin-bottom: 4px; }
+.doc-org { color: var(--ink-2); font-size: 14px; }
+.doc-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+.doc-meta span { font-size: 12px; background: var(--muted); border-radius: 999px; padding: 2px 10px; color: var(--ink-2); }
+.doc-sub { font-weight: 600; margin: 10px 0 6px; }
+.doc-table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+.doc-table th, .doc-table td { border: 1px solid var(--hairline); padding: 6px 8px; font-size: 13px; text-align: start; }
+.doc-line { margin: 0 0 8px; color: var(--ink-2); font-size: 14px; }
+.doc-sign { margin-top: 10px; font-size: 13px; color: var(--ink-3); }
+.form-line { border-bottom: 1px dashed var(--hairline); height: 34px; margin-bottom: 8px; }
+.form-line small { color: var(--ink-3); font-size: 12px; }
+.b-pdca { display: none; }
+
+.quiz { margin: 30px 0 10px; }
+.quiz h3 { font-size: 18px; margin: 0 0 12px; }
+.q { background: var(--raised); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+.q-text { font-weight: 600; margin: 0 0 10px; }
+.q-opts { display: grid; gap: 8px; }
+.q-opt { text-align: start; border: 1px solid var(--hairline); background: #fff; border-radius: 10px; padding: 10px 12px; }
+.q-opt.ok { border-color: var(--seafoam); background: #eef6f1; }
+.q-opt.no { border-color: #d9a8a0; background: #fdf0ee; }
+.q-why { margin: 10px 0 0; font-size: 14px; color: var(--ink-2); }
+.mark { margin-top: 18px; }
+.mark.is-done { background: var(--seafoam); border-color: var(--seafoam); }
+.lesson-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; }
+.loading { color: var(--ink-3); }
+
+.auth-card { max-width: 420px; margin: 30px auto; background: var(--raised); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 24px; }
+.auth-card h1 { font-size: 22px; margin: 0 0 14px; }
+.auth-card form { display: grid; gap: 10px; }
+.auth-card input { font: inherit; padding: 11px 12px; border: 1px solid var(--hairline); border-radius: 10px; background: #fff; }
+.auth-msg { color: #a3402f; font-size: 14px; min-height: 20px; margin: 10px 0 4px; }
+
+.site-footer { border-top: 1px solid var(--hairline); padding: 22px 0 40px; color: var(--ink-3); font-size: 13px; }
+.site-footer a { color: var(--ink-2); }
