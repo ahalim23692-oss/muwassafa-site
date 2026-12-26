@@ -326,7 +326,7 @@
       <a href="/terms/"><span class="ar">الشروط والأحكام</span><span class="en">Terms and conditions</span></a>
       <a href="/refunds/"><span class="ar">سياسة الاسترجاع</span><span class="en">Refund policy</span></a>
       <a href="/privacy/"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a>
-      <a href="/v/"><span class="ar">التحقق من شهادة</span><span class="en">Verify a certificate</span></a>
+      <a href="/v/"><span class="ar">التحقق من سجل التعلّم</span><span class="en">Verify a learning record</span></a>
     </nav>
   </div>
   <div class="wrap footer-bottom">
@@ -442,7 +442,7 @@
         'Content-Type': 'application/json',
         'apikey': KEY,
         'Authorization': 'Bearer ' + KEY,
-        'Prefer': 'resolution=merge-duplicates,return=minimal'
+        'Prefer': 'resolution=ignore-duplicates,return=minimal'
       },
       body: JSON.stringify(rec)
     }).then(function (r) {
