@@ -16,14 +16,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://muwassafa.com/">
 <link rel="stylesheet" href="fonts/_faces.css?v=3">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="ds.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main"><span class="ar">تخطَّ إلى المحتوى</span><span class="en">Skip to content</span></a>
 
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="/" aria-label="مواصفة — الرئيسية"><img src="assets/logo.svg" alt="مواصفة Muwassafa"></a>
+    <a class="brand" href="/" aria-label="مواصفة — الرئيسية"><img src="assets/logo.svg" alt="مواصفة Muwassafa"><span class="brand-word">Muwassafa</span></a>
     <nav class="nav" aria-label="أقسام الموقع">
       <a href="/course"><span class="ar">ابدأ التعلّم</span><span class="en">Start learning</span></a>
       <a href="#tracks"><span class="ar">المسارات</span><span class="en">Tracks</span></a>
@@ -35,7 +35,7 @@
     <div class="header-tools">
       <a class="lang-btn" id="accountLink" href="/course/#/account"><span class="ar">ادخل</span><span class="en">Sign in</span></a>
       <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
-      <a class="header-cta" href="#soon"><span class="ar">قريبًا</span><span class="en">Coming soon</span></a>
+      <a class="btn btn-ghost" href="/course" style="min-height:38px;padding:6px 14px;font-size:14px"><span class="ar">ابدأ التعلّم</span><span class="en">Start learning</span></a>
     </div>
   </div>
 </header>
@@ -46,8 +46,8 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <span class="eyebrow">
-          <span class="ar">موقع عربي لمعايير الجودة والسلامة والتحسين</span>
-          <span class="en">An Arabic site for quality, safety and improvement standards</span>
+          <span class="ar">منصة عربية لمعايير الجودة والسلامة والتحسين</span>
+          <span class="en">An Arabic platform for quality, safety and improvement standards</span>
         </span>
         <h1>
           <span class="ar">تعلّم معايير الجودة والسلامة بالعربي، من أول درس للتقييم النهائي.</span>
@@ -58,17 +58,15 @@
           <span class="en">Nine tracks: quality management, food safety, environment, occupational safety, laboratory competence, data analysis, Six Sigma, the implementation track and internal auditing. 164 lessons and 765 questions, in Arabic and English, each built on a real problem on the production line.</span>
         </p>
         <p class="hero-strong">
-          <span class="ar">كل مسار: دروس مكتوبة، وفيديوهات، وأسئلة بعد كل درس، وتقييم نهائي، وشهادة إتمام داخلية. ومسار ISO 9001 كامل مجاني في البيتا.</span>
-          <span class="en">Every track: written lessons, videos, questions after each lesson, a final assessment and an internal completion certificate. The ISO 9001 track is free in full during the beta.</span>
+          <span class="ar">كل مسار: دروس مكتوبة، وفيديوهات، وأسئلة بعد كل درس، وتقييم نهائي، وشهادة إتمام داخلية.</span>
+          <span class="en">Every track: written lessons, videos, questions after each lesson, a final assessment and an internal completion certificate.</span>
         </p>
         <div class="hero-cta">
           <a class="btn" href="/course">
             <span class="ar">ابدأ التعلّم مجانًا</span><span class="en">Start learning free</span>
             <span class="btn-sub"><span class="ar">مسار ISO 9001 مفتوح من غير اشتراك</span><span class="en">The ISO 9001 track is open without a subscription</span></span>
           </a>
-          <a class="btn btn-ghost" href="#soon">
-            <span class="ar">التطبيق قريبًا</span><span class="en">The app is coming</span>
-          </a>
+          <a class="btn btn-quiet" href="#tracks"><span class="ar">شوف المسارات التسعة</span><span class="en">See the nine tracks</span></a>
         </div>
         <p class="hero-note">
           <span class="ar">عربي وإنجليزي · الدفع لسه مش مفعّل · شهادات إتمام داخلية، مش شهادة ISO رسمية ولا مؤهل معتمد.</span>
@@ -81,19 +79,18 @@
   <section class="section" id="tracks">
     <div class="wrap">
       <div class="section-head">
-        <h2><span class="ar">المسارات التسعة</span><span class="en">The nine tracks</span></h2>
+        <h2><span class="ar">المسارات</span><span class="en">The tracks</span></h2>
         <p>
-          <span class="ar">164 درس و765 سؤال، عربي وإنجليزي. وفي البيتا، مسار ISO 9001 كامل مجاني.</span>
-          <span class="en">164 lessons and 765 questions, in Arabic and English. In the beta, the ISO 9001 track is free in full.</span>
+          <span class="ar">تسعة مسارات، ١٦٤ درسًا و٧٦٥ سؤالًا، عربي وإنجليزي. مسار ISO 9001 كامل مجاني في البيتا.</span>
+          <span class="en">Nine tracks, 164 lessons and 765 questions, in Arabic and English. The ISO 9001 track is free in full during the beta.</span>
         </p>
       </div>
       <div class="live-tracks" id="liveTracks" aria-live="polite">
-        <p class="live-loading"><span class="ar">بيحمّل المسارات…</span><span class="en">Loading the tracks…</span></p>
+        <p class="muted"><span class="ar">بيحمّل المسارات…</span><span class="en">Loading the tracks…</span></p>
       </div>
-      <noscript><p class="live-note"><span class="ar">فعّل جافاسكربت عشان تشوف المسارات وتدخل عليها.</span><span class="en">Enable JavaScript to see the tracks and open them.</span></p></noscript>
-      <p class="live-note">
-        <span class="ar">الدخول مجاني. مسار ISO 9001 كامل مفتوح في البيتا، وفي مسار سلامة الغذاء درسان مفتوحان للمعاينة.</span>
-        <span class="en">Signing in is free. The ISO 9001 track is open in full during the beta, and the food-safety track has two open preview lessons.</span>
+      <p class="muted" style="margin-block-start:var(--s-4);font-size:var(--t-2)">
+        <span class="ar">الدخول مجاني. مسار ISO 9001 مفتوح بالكامل، وفي مسار سلامة الغذاء درسان مفتوحان للمعاينة.</span>
+        <span class="en">Signing in is free. The ISO 9001 track is open in full, and the food-safety track has two open preview lessons.</span>
       </p>
     </div>
   </section>
@@ -400,6 +397,6 @@
 })();
 </script>
 <script src="/course/vendor/supabase.js" defer></script>
-<script src="home-live.js?v=3" defer></script>
+<script src="home-live.js?v=5" defer></script>
 </body>
 </html>
