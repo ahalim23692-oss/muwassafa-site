@@ -31,7 +31,7 @@
       var head = el('span', 'lt-top');
       head.appendChild(el('span', 'lt-num', n));
       var pill;
-      if (!live) pill = el('span', 'lt-pill soon', L === 'ar' ? 'قريبًا' : 'Soon');
+      if (!live) pill = el('span', 'lt-pill soon', L === 'ar' ? 'قريبًا على الموقع' : 'Coming to the site');
       else if (tr.is_free) pill = el('span', 'lt-pill free', L === 'ar' ? 'مجاني في البيتا' : 'Free in the beta');
       else if (subs.indexOf(tr.slug) >= 0 || subs.indexOf('*') >= 0) pill = el('span', 'lt-pill open', L === 'ar' ? 'مفتوح لك' : 'In your plan');
       else pill = el('span', 'lt-pill paid', L === 'ar' ? 'بالاشتراك' : 'With a subscription');
