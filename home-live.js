@@ -72,6 +72,14 @@
       .select('slug,ord,code,title_ar,title_en,is_free,lesson_count,question_count')
       .order('ord');
     if (t.error) { box.innerHTML = ''; return; }
+    // a track is openable only when its lessons are actually on the site
+    var l = await sb.from('lessons').select('track_slug');
+    var have = {};
+    (l.data || []).forEach(function (row) { have[row.track_slug] = (have[row.track_slug] || 0) + 1; });
+    (t.data || []).forEach(function (tr) {
+      tr.on_site = have[tr.slug] || 0;
+      if (!tr.on_site) tr.lesson_count = 0;
+    });
     draw(t.data || [], subs);
   }
 
