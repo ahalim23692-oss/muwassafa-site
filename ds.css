@@ -306,12 +306,15 @@ a.tcard:hover { box-shadow: var(--shadow-3); transform: translateY(-2px); border
 
 /* ---------- skip link ---------- */
 .skip {
-  position: absolute; inset-inline-start: 50%; translate: -50% -120%;
-  z-index: 100; background: var(--navy-800); color: #fff;
-  padding: 10px 16px; border-radius: 0 0 var(--r-md) var(--r-md);
-  font-size: var(--t-2); transition: translate .18s var(--ease);
+  position: fixed; inset-inline-start: 16px; top: -80px; z-index: 100;
+  background: var(--navy-800); color: #fff; padding: 10px 16px;
+  border-radius: var(--r-md); font-size: var(--t-2);
+  transition: top .18s var(--ease);
 }
-.skip:focus { translate: -50% 0; color: #fff; }
+.skip:focus { top: 12px; color: #fff; }
+
+/* the nav carries the primary action; keep the header CTA for desktop only */
+@media (max-width: 899px) { .header-tools .btn-ghost { display: none; } }
 
 /* ---------- track tile: title inside the thumbnail ---------- */
 .tcard-media .tile { justify-content: space-between; }
