@@ -8,6 +8,10 @@
   if (!box || !window.supabase) return;
 
   var sb = window.supabase.createClient(URL_, KEY);
+  var FAM = {iso9001:'quality', iso22000:'food', iso14001:'env', iso45001:'ohs', iso17025:'lab',
+             data:'data', sigma:'sigma', impl:'impl', audit:'audit'};
+  var SHORT = {iso9001:'ISO 9001', iso22000:'ISO 22000', iso14001:'ISO 14001', iso45001:'ISO 45001',
+               iso17025:'ISO/IEC 17025', data:'Data', sigma:'Six Sigma', impl:'Implementation', audit:'Auditing'};
   var L = function () { return document.documentElement.getAttribute('data-lang') || 'ar'; };
 
   function el(t, c, txt) {
@@ -26,9 +30,9 @@
     if (onSite) node.href = '/course/#/track/' + tr.slug;
 
     var media = el('div', 'tcard-media');
-    var tile = el('div', 'tile');
+    var tile = el('div', 'tile tile-' + (FAM[tr.slug] || 'quality'));
     tile.appendChild(el('span', 'tnum', n));
-    tile.appendChild(el('span', 'tcode', tr.code));
+    tile.appendChild(el('span', 'tbig', SHORT[tr.slug] || tr.code));
     media.appendChild(tile);
 
     var pill;
@@ -42,7 +46,6 @@
 
     var body = el('div', 'tcard-body');
     body.appendChild(el('div', 'tcard-name', lang === 'ar' ? tr.title_ar : tr.title_en));
-    body.appendChild(el('div', 'tcard-code', tr.code));
     if (onSite) {
       body.appendChild(el('div', 'tcard-meta',
         lang === 'ar' ? tr.lesson_count + ' درس · ' + tr.question_count + ' سؤال'
