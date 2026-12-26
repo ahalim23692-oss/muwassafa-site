@@ -247,6 +247,26 @@
     var isOpen = entitled(tr);
     var lessons = lessonsOf(slug);
 
+    if (!lessons.length) {
+      var backTop = el('a', 'back', '← ' + t('tracks'));
+      backTop.href = '#/';
+      app.appendChild(backTop);
+      var hd = el('section', 'page-head');
+      hd.appendChild(el('span', 'track-code', tr.code));
+      hd.appendChild(el('h1', null, S.lang === 'ar' ? tr.title_ar : tr.title_en));
+      app.appendChild(hd);
+      var soonPanel = el('div', 'note-lock');
+      soonPanel.appendChild(el('strong', null, S.lang === 'ar' ? 'المسار ده بيتنقل للموقع دلوقتي' : 'This track is being moved to the site'));
+      soonPanel.appendChild(el('p', null, S.lang === 'ar'
+        ? 'دروسه لسه في نسخة التطبيق. هنا هتلاقيها أول ما تتنقل، وهنقول لما تبقى جاهزة.'
+        : 'Its lessons are still in the app build. They will appear here as soon as they are moved, and we will say when they are ready.'));
+      var backLink = el('a', 'btn btn-primary', S.lang === 'ar' ? 'رجوع للمسارات' : 'Back to the tracks');
+      backLink.href = '#/';
+      soonPanel.appendChild(backLink);
+      app.appendChild(soonPanel);
+      return;
+    }
+
     var back = el('a', 'back', '← ' + t('tracks'));
     back.href = '#/';
     app.appendChild(back);
