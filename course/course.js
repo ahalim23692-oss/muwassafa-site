@@ -165,6 +165,12 @@
     return lessonsOf(slug).filter(function (l) { return S.progress[l.id] && S.progress[l.id].done; }).length;
   }
 
+  // Preview media for free lessons inside a paid track lives under preview/<track>/,
+  // because the storage policy can only judge a file by its folder.
+  function mediaBase(lesson, track) {
+    return (lesson.is_free && !track.is_free) ? 'preview/' + track.slug : track.slug;
+  }
+
   async function signedUrl(trackSlug, path) {
     var key = trackSlug + '/' + path;
     if (S.signed[key]) return S.signed[key];
@@ -326,7 +332,7 @@
       var blocks = (S.lang === 'en' && res.data.blocks_en && res.data.blocks_en.length)
         ? res.data.blocks_en : res.data.blocks;
       for (var i = 0; i < blocks.length; i++) {
-        holder.appendChild(await renderBlock(blocks[i], lesson.track_slug));
+        holder.appendChild(await renderBlock(blocks[i], mediaBase(lesson, tr)));
       }
       if (res.data.quiz && res.data.quiz.length) {
         holder.appendChild(renderQuiz(id, res.data.quiz));
