@@ -1,38 +1,68 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-lang="ar">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مواصفة — المسارات</title>
+<meta name="description" content="مسارات مواصفة: اقرأ الدروس والأسئلة، ومسار ISO 9001 كامل مجاني في البيتا.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../fonts/_faces.css?v=3">
-<link rel="stylesheet" href="course.css?v=2">
+<meta name="theme-color" content="#0F4C5C">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/fonts/_faces.css?v=3">
+<link rel="stylesheet" href="/styles.css?v=7">
+<link rel="stylesheet" href="course.css?v=4">
 </head>
 <body>
 
 <header class="site-header">
-  <div class="header-in">
-    <a class="brand" href="/" aria-label="مواصفة"><img src="../assets/logo.svg" alt="مواصفة Muwassafa"></a>
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="مواصفة — الرئيسية"><img src="/assets/logo.svg" alt="مواصفة Muwassafa"></a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="/course"><span class="ar">المسارات</span><span class="en">Tracks</span></a>
+      <a href="/#how"><span class="ar">إزاي بيشتغل</span><span class="en">How it works</span></a>
+      <a href="/#factory"><span class="ar">مشروع الشهر</span><span class="en">Monthly project</span></a>
+      <a href="/#cert"><span class="ar">الشهادة</span><span class="en">Certificate</span></a>
+      <a href="/#pricing"><span class="ar">الأسعار</span><span class="en">Pricing</span></a>
+    </nav>
     <div class="header-tools">
       <span id="account"></span>
       <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      <a class="header-cta" href="/#soon"><span class="ar">قريبًا</span><span class="en">Coming soon</span></a>
     </div>
   </div>
 </header>
 
-<main class="wrap" id="app">
+<main class="wrap reader" id="app">
   <p class="loading">…</p>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    مواصفة — القاهرة، مصر · <a href="mailto:info@muwassafa.com">info@muwassafa.com</a> ·
-    <a href="/terms/">الشروط</a> · <a href="/privacy/">الخصوصية</a>
+  <div class="wrap footer-in">
+    <div>
+      <div class="footer-brand"><img src="/assets/logo-white.svg" alt="مواصفة Muwassafa"></div>
+      <p class="footer-meta" style="margin-block-start:10px">
+        <span class="ar">٦ أكتوبر، الجيزة، مصر</span><span class="en">6th of October, Giza, Egypt</span><br>
+        <a href="mailto:info@muwassafa.com">info@muwassafa.com</a>
+      </p>
+    </div>
+    <nav class="footer-links" aria-label="روابط">
+      <a href="/"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="/course"><span class="ar">المسارات</span><span class="en">Tracks</span></a>
+      <a href="/#pricing"><span class="ar">الأسعار</span><span class="en">Pricing</span></a>
+      <a href="/terms/"><span class="ar">الشروط والأحكام</span><span class="en">Terms and conditions</span></a>
+      <a href="/refunds/"><span class="ar">سياسة الاسترجاع</span><span class="en">Refund policy</span></a>
+      <a href="/privacy/"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a>
+      <a href="/v/"><span class="ar">التحقق من سجل التعلّم</span><span class="en">Verify a learning record</span></a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span class="ar">مواصفة Muwassafa · الأرقام من نسخة التطبيق، ديسمبر 2026.</span>
+    <span class="en">Muwassafa · The numbers come from the app build, December 2026.</span>
   </div>
 </footer>
 
 <script src="vendor/supabase.js"></script>
-<script src="course.js?v=2"></script>
+<script src="course.js?v=4"></script>
 </body>
 </html>
