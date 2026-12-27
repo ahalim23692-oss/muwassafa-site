@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مواصفة · تعلّم معايير الجودة والسلامة بالعربي</title>
+<meta name="description" content="منصة عربية لمعايير الجودة والسلامة: تسعة مسارات، 149 درسًا و720 سؤالًا، عربي وإنجليزي. مسار ISO 9001 كامل مجاني في البيتا.">
+<meta name="theme-color" content="#102C3A">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ds2.css?v=2">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="./" aria-label="مواصفة — الرئيسية">
+      <span class="mark" aria-hidden="true"><span></span></span>
+      <span>مواصفة<small>MUWASSAFA</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#paths"><span class="ar">المسارات</span><span class="en">Learning paths</span></a>
+      <a href="#why"><span class="ar">ليه مواصفة</span><span class="en">Why Muwassafa</span></a>
+      <a href="#plans"><span class="ar">الأسعار</span><span class="en">Plans</span></a>
+      <a href="#faq"><span class="ar">أسئلة</span><span class="en">FAQ</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+      <a class="btn btn-primary btn-sm" href="/course/"><span class="ar">ابدأ التعلّم</span><span class="en">Start learning</span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+      <span class="eyebrow"><span class="ar">منصة عربية لمعايير الجودة والسلامة</span><span class="en">An Arabic platform for quality and safety standards</span></span>
+      <h1 class="h-hero">
+        <span class="ar">المعايير مشروحة بالعربي زي ما بتقابلك على خط الإنتاج.</span>
+        <span class="en">Standards explained in Arabic the way you meet them on the production line.</span>
+      </h1>
+      <p class="hero-lead">
+        <span class="ar">تسعة مسارات مبنية على مشاكل حقيقية: دروس مكتوبة، وفيديوهات، وأسئلة بعد كل درس، وتقييم نهائي. 149 درسًا و720 سؤالًا، عربي وإنجليزي.</span>
+        <span class="en">Nine tracks built on real problems: written lessons, videos, questions after every lesson, and a final assessment. 149 lessons and 720 questions, in Arabic and English.</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="/course/">
+          <span class="ar">ابدأ التعلّم مجانًا</span><span class="en">Start learning free</span>
+        </a>
+        <a class="btn btn-ghost" href="#paths" style="background:rgb(255 255 255 / .06); border-color:rgb(255 255 255 / .22); color:#EAF3F6">
+          <span class="ar">شوف المسارات التسعة</span><span class="en">See the nine tracks</span>
+        </a>
+      </div>
+      <p class="hero-note">
+        <span class="ar"><strong>مسار ISO 9001 كامل مجاني في البيتا</strong> · الدفع لسه مش مفعّل · شهادات إتمام داخلية، مش شهادة ISO رسمية ولا مؤهل معتمد.</span>
+        <span class="en"><strong>The full ISO 9001 track is free during the beta</strong> · Payment is not live yet · Internal completion certificates, not an official ISO certificate or an accredited qualification.</span>
+      </p>
+      <div class="hero-stats">
+        <div><b class="mono-num">9</b><span><span class="ar">مسارات</span><span class="en">tracks</span></span></div>
+        <div><b class="mono-num">149</b><span><span class="ar">درسًا</span><span class="en">lessons</span></span></div>
+        <div><b class="mono-num">720</b><span><span class="ar">سؤالًا</span><span class="en">questions</span></span></div>
+        <div><b class="mono-num">26</b><span><span class="ar">درسًا من غير حساب</span><span class="en">lessons with no account</span></span></div>
+      </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-card">
+          <div class="hv-top">
+            <span class="hv-code" id="hvCode">ISO 9001</span>
+            <span class="hv-step" id="hvStep"></span>
+          </div>
+          <p class="hv-title" id="hvTitle"></p>
+          <div class="hv-rows" id="hvRows"></div>
+          <div class="hv-foot">
+            <span class="badge badge-free"><span class="ar">مجاني في البيتا</span><span class="en">Free in the beta</span></span>
+            <span class="hv-go"><span class="ar">افتح الدرس ←</span><span class="en">Open lesson →</span></span>
+          </div>
+        </div>
+        <div class="hv-chip">
+          <b id="hvQ">—</b>
+          <span><span class="ar">سؤالًا في المسار</span><span class="en">questions in the track</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="paths">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="eyebrow"><span class="ar">المسارات</span><span class="en">Learning paths</span></span>
+          <h2><span class="ar">تسعة مسارات، من أول درس للتقييم النهائي</span><span class="en">Nine tracks, from the first lesson to the final assessment</span></h2>
+        </div>
+        <p class="small">
+          <span class="ar">كل مسار: دروس مكتوبة، وفيديوهات في بعض الدروس، وأسئلة بعد كل درس، وتقييم نهائي، وشهادة إتمام داخلية.</span>
+          <span class="en">Every track: written lessons, videos on some lessons, questions after each lesson, a final assessment, and an internal completion certificate.</span>
+        </p>
+      </div>
+      <div class="grid paths" id="pathsGrid" aria-live="polite">
+        <div class="skeleton" style="height:260px"></div>
+        <div class="skeleton" style="height:260px"></div>
+        <div class="skeleton" style="height:260px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-white" id="why">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="eyebrow"><span class="ar">ليه مواصفة</span><span class="en">Why Muwassafa</span></span>
+          <h2><span class="ar">المواصفة زي ما بتتطبق، مش زي ما هي مكتوبة</span><span class="en">The standard as it is applied, not as it is written</span></h2>
+        </div>
+      </div>
+      <div class="grid why">
+        <article class="card">
+          <div class="icon-chip">01</div>
+          <h3><span class="ar">كل درس بيبدأ بمشكلة على الأرض</span><span class="en">Every lesson starts with a problem on the floor</span></h3>
+          <p><span class="ar">شكوى اتكررت تلات مرات، أو دفعة خرجت بلا سجل تتبع. الأول المشكلة، وبعدين البند اللي بيحلها، وبعدين الورقة اللي تثبتها.</span><span class="en">A complaint that came back three times, a batch that left with no traceability record. First the problem, then the clause that answers it, then the paper that proves it.</span></p>
+        </article>
+        <article class="card">
+          <div class="icon-chip">02</div>
+          <h3><span class="ar">عربي وإنجليزي في نفس الدرس</span><span class="en">Arabic and English in the same lesson</span></h3>
+          <p><span class="ar">المحتوى مكتوب بالعربي، والنسخة الإنجليزية جنبه. بدّل اللغة في أي وقت من غير ما تسيب الدرس.</span><span class="en">The content is written in Arabic with the English version beside it. Switch language at any point without leaving the lesson.</span></p>
+        </article>
+        <article class="card">
+          <div class="icon-chip gold">03</div>
+          <h3><span class="ar">الوصول مربوط بحسابك</span><span class="en">Access is tied to your account</span></h3>
+          <p><span class="ar">الدرس المدفوع مش بيتحمل في المتصفح غير لحساب ليه وصول. مفيش لينكات تتشارك، والوصول بيتفتح ويتقفل من السيرفر.</span><span class="en">A paid lesson is not sent to the browser except for an account with access. There are no shareable links; access opens and closes on the server.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow"><span class="ar">اللي بتاخده</span><span class="en">What you get</span></span>
+        <h2><span class="ar">تعلّم يقدر يتنقل معاك</span><span class="en">Learning that travels with you</span></h2>
+        <ul class="benefits mt-6">
+          <li><span class="tick">✓</span><div><b><span class="ar">تقدمك محفوظ على حسابك</span><span class="en">Progress saved to your account</span></b><span><span class="ar">أي درس خلصته بيتسجل، وتكمل من المكان اللي وقفت عنده من أي جهاز.</span><span class="en">Every lesson you finish is recorded, and you continue where you stopped from any device.</span></span></div></li>
+          <li><span class="tick">✓</span><div><b><span class="ar">سؤال بشرح لكل اختيار</span><span class="en">Every option explained</span></b><span><span class="ar">مش بس الإجابة الصح: كل اختيار ليه سبب ليه غلط، والبند اللي بيحكم.</span><span class="en">Not just the right answer: every option carries why it is wrong, and the clause that decides it.</span></span></div></li>
+          <li><span class="tick">✓</span><div><b><span class="ar">شهادة إتمام داخلية لكل مسار</span><span class="en">An internal completion certificate per track</span></b><span><span class="ar">مكتوب على وشها «شهادة إتمام كورس». مش شهادة ISO رسمية، ومش مؤهل معتمد ولا بديل عنه.</span><span class="en">Its face reads "Course completion certificate". Not an official ISO certificate, and not an accredited qualification or a substitute for one.</span></span></div></li>
+          <li><span class="tick">✓</span><div><b><span class="ar">حزام Six Sigma سجل تعلّم موثّق</span><span class="en">The Six Sigma belt is a documented learning record</span></b><span><span class="ar">بيطلع بكود QR ورابط تحقق عام، ومسجّل كسجل تعلّم داخلي مش شهادة معتمدة.</span><span class="en">Issued with a QR code and a public verification link, recorded as an internal learning record, not an accredited certification.</span></span></div></li>
+        </ul>
+      </div>
+      <aside class="card" style="background:var(--navy); border-color:var(--navy); color:#DCE9EE">
+        <h3 style="color:#fff"><span class="ar">ابدأ من غير ما تدفع</span><span class="en">Start without paying</span></h3>
+        <p style="color:#B9CBD3"><span class="ar">مسار ISO 9001 كامل مفتوح، وفي مسار سلامة الغذاء درسين معاينة. 26 درسًا من غير حساب، وبدون بيانات دفع.</span><span class="en">The full ISO 9001 track is open, and the food-safety track has two preview lessons. 26 lessons with no account, and no payment details.</span></p>
+        <div class="mt-6" style="display:grid; gap:12px">
+          <a class="btn btn-primary" href="/course/"><span class="ar">افتح المسارات</span><span class="en">Open the tracks</span></a>
+          <a class="btn btn-ghost" href="/v/" style="border-color:rgb(255 255 255 / .25); color:#EAF3F6"><span class="ar">تحقق من سجل تعلّم</span><span class="en">Verify a learning record</span></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section on-white" id="plans">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="eyebrow"><span class="ar">الأسعار</span><span class="en">Plans</span></span>
+          <h2><span class="ar">خطط بالجنيه المصري، شهري وسنوي</span><span class="en">Plans in Egyptian pounds, monthly and yearly</span></h2>
+        </div>
+        <p class="small"><span class="ar">الدفع لسه مش مفعّل. الأسعار دي هي أسعار البيتا المعلنة، ومفيش أي مبلغ بيتحصّل دلوقتي.</span><span class="en">Payment is not live yet. These are the announced beta prices, and no amount is collected today.</span></p>
+      </div>
+      <div class="grid plans">
+        <article class="plan">
+          <div class="plan-name"><span class="ar">مجاني</span><span class="en">Free</span><small><span class="ar">من غير اشتراك</span><span class="en">no subscription</span></small></div>
+          <div class="plan-price">0 <small><span class="ar">ج.م</span><span class="en">EGP</span></small></div>
+          <ul>
+            <li><span class="ar">26 درسًا مفتوحة</span><span class="en">26 open lessons</span></li>
+            <li><span class="ar">مسار ISO 9001 كامل</span><span class="en">the full ISO 9001 track</span></li>
+            <li><span class="ar">درسان معاينة من سلامة الغذاء</span><span class="en">two food-safety preview lessons</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="/course/"><span class="ar">ابدأ مجانًا</span><span class="en">Start free</span></a>
+        </article>
+        <article class="plan">
+          <div class="plan-name">Foundation<small><span class="ar">أساسيات المعايير</span><span class="en">the basics of the standards</span></small></div>
+          <div class="plan-price">99 <small><span class="ar">ج.م / شهر</span><span class="en">EGP / month</span></small></div>
+          <ul>
+            <li><span class="ar">699 ج.م سنويًا</span><span class="en">EGP 699 per year</span></li>
+            <li><span class="ar">مسارات الأساسيات</span><span class="en">the foundation tracks</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="/course/"><span class="ar">التفاصيل</span><span class="en">Details</span></a>
+        </article>
+        <article class="plan featured" data-label="الأكثر طلبًا">
+          <div class="plan-name">Muwassafa Pro<small><span class="ar">المسارات والأحزمة</span><span class="en">the tracks and the belts</span></small></div>
+          <div class="plan-price">199 <small><span class="ar">ج.م / شهر</span><span class="en">EGP / month</span></small></div>
+          <ul>
+            <li><span class="ar">1,499 ج.م سنويًا</span><span class="en">EGP 1,499 per year</span></li>
+            <li><span class="ar">كل المسارات وأحزمة Six Sigma</span><span class="en">every track and the Six Sigma belts</span></li>
+          </ul>
+          <a class="btn btn-primary" href="/course/"><span class="ar">التفاصيل</span><span class="en">Details</span></a>
+        </article>
+        <article class="plan">
+          <div class="plan-name">Professional<small><span class="ar">للمحترفين</span><span class="en">for professionals</span></small></div>
+          <div class="plan-price">349 <small><span class="ar">ج.م / شهر</span><span class="en">EGP / month</span></small></div>
+          <ul>
+            <li><span class="ar">2,499 ج.م سنويًا</span><span class="en">EGP 2,499 per year</span></li>
+            <li><span class="ar">مقعد شركة: 2,499 ج.م للمقعد سنويًا، بحد أدنى 10 مقاعد</span><span class="en">company seat: EGP 2,499 per seat per year, minimum 10 seats</span></li>
+          </ul>
+          <a class="btn btn-ghost" href="mailto:info@muwassafa.com?subject=Company%20seat%20enquiry%20-%20Muwassafa"><span class="ar">تواصل معنا</span><span class="en">Contact us</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="eyebrow"><span class="ar">أسئلة</span><span class="en">FAQ</span></span>
+          <h2><span class="ar">أسئلة بتتكرر</span><span class="en">Questions that come up</span></h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary><span class="ar">الشهادة معتمدة؟</span><span class="en">Is the certificate accredited?</span></summary>
+          <p><span class="ar">لا. شهادة إتمام الكورس داخلية ومكتوب على وشها «شهادة إتمام كورس»: مش شهادة ISO رسمية، ومش مؤهل معتمد ولا بديل عنه. وحزام Six Sigma سجل تعلّم داخلي موثّق بكود QR وصفحة تحقق، مش شهادة معتمدة. ومواصفة مش جهة اعتماد.</span><span class="en">No. The course completion certificate is internal and its face reads "Course completion certificate": not an official ISO certificate, and not an accredited qualification or a substitute for one. The Six Sigma belt is an internal learning record with a QR code and a verification page, not an accredited certification. Muwassafa is not a certification body.</span></p>
+        </details>
+        <details>
+          <summary><span class="ar">إيه اللي بيفتح من غير اشتراك؟</span><span class="en">What opens without a subscription?</span></summary>
+          <p><span class="ar">مسار ISO 9001 كامل (24 درسًا)، ودرسان معاينة من مسار سلامة الغذاء: 26 درسًا في المجموع، من غير حساب أصلًا.</span><span class="en">The full ISO 9001 track (24 lessons) and two preview lessons from the food-safety track: 26 lessons in total, with no account at all.</span></p>
+        </details>
+        <details>
+          <summary><span class="ar">الاشتراك بيفتح المحتوى إزاي؟</span><span class="en">How does a subscription open the content?</span></summary>
+          <p><span class="ar">الاشتراك مربوط بحسابك في قاعدة البيانات، والدرس المدفوع مش بيتبعت للمتصفح غير للحساب اللي ليه وصول. لو حاولت تطلب الدرس من غير اشتراك، بيرجع فاضي.</span><span class="en">The subscription sits on your account in the database, and a paid lesson is only sent to the browser for an account with access. Ask for it without one and the answer is empty.</span></p>
+        </details>
+        <details>
+          <summary><span class="ar">أقدر أدفع دلوقتي؟</span><span class="en">Can I pay now?</span></summary>
+          <p><span class="ar">الدفع لسه مش مفعّل، ومفيش أي مبلغ بيتحصّل من الموقع. الأسعار المعلنة هي أسعار البيتا، ولما الدفع يشتغل هنعلن الطرق المتاحة والسعر النهائي قبل أي خصم.</span><span class="en">Payment is not live yet, and no amount is collected through the site. The published prices are beta prices; when payment goes live we will publish the available methods and the final price before anything is charged.</span></p>
+        </details>
+        <details>
+          <summary><span class="ar">أذاكر من الموبايل؟</span><span class="en">Can I study on my phone?</span></summary>
+          <p><span class="ar">أيوه. الموقع متظبط للموبايل الأول، والقراءة والتقييم بيشتغلوا على شاشة صغيرة. تطبيق أندرويد لسه قيد التجهيز، والمسارات هنا على الموقع.</span><span class="en">Yes. The site is built for the phone first, and reading and assessments work on a small screen. The Android app is still in preparation; the tracks are here on the site.</span></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./"><span class="mark" aria-hidden="true"><span></span></span><span>مواصفة<small>MUWASSAFA</small></span></a>
+        <p class="mt-4" style="max-width:34ch"><span class="ar">منصة عربية لمعايير الجودة والسلامة والتحسين. شهادات إتمام داخلية، مش شهادات ISO رسمية.</span><span class="en">An Arabic platform for quality, safety and improvement standards. Internal completion certificates, not official ISO certificates.</span></p>
+      </div>
+      <div>
+        <h4><span class="ar">الموقع</span><span class="en">The site</span></h4>
+        <div class="footer-links">
+          <a href="/course/"><span class="ar">المسارات</span><span class="en">Learning paths</span></a>
+          <a href="/v/"><span class="ar">تحقق من سجل تعلّم</span><span class="en">Verify a learning record</span></a>
+          <a href="#plans"><span class="ar">الأسعار</span><span class="en">Plans</span></a>
+          <a href="#faq"><span class="ar">أسئلة</span><span class="en">FAQ</span></a>
+        </div>
+      </div>
+      <div>
+        <h4><span class="ar">قانوني وتواصل</span><span class="en">Legal and contact</span></h4>
+        <div class="footer-links">
+          <a href="/terms/"><span class="ar">الشروط والأحكام</span><span class="en">Terms and conditions</span></a>
+          <a href="/privacy/"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy policy</span></a>
+          <a href="/refunds/"><span class="ar">سياسة الاسترجاع</span><span class="en">Refund policy</span></a>
+          <a href="mailto:info@muwassafa.com">info@muwassafa.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="ar">مواصفة · ٦ أكتوبر، الجيزة، مصر</span><span class="en">Muwassafa · 6th of October, Giza, Egypt</span></span>
+      <span><span class="ar">الدفع لسه مش مفعّل · شهادات إتمام داخلية</span><span class="en">Payment not live yet · internal completion certificates</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/course/vendor/supabase.js"></script>
+<script src="preview-home.js?v=1"></script>
+<script>
+(function(){
+  var root=document.documentElement;
+  var btn=document.getElementById('langBtn');
+  function setLang(l){
+    root.setAttribute('data-lang',l);
+    root.setAttribute('lang',l);
+    root.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    btn.textContent = l==='ar' ? 'EN' : 'عربي';
+    btn.setAttribute('aria-label', l==='ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    try{localStorage.setItem('muw-lang',l);}catch(e){}
+    if(window.PreviewHome && window.PreviewHome.redraw) window.PreviewHome.redraw();
+  }
+  var start='ar';
+  try{ start=localStorage.getItem('muw-lang')||'ar'; }catch(e){}
+  setLang(start==='en'?'en':'ar');
+  btn.addEventListener('click',function(){ setLang(root.getAttribute('data-lang')==='ar'?'en':'ar'); });
+})();
+</script>
+</body>
+</html>
